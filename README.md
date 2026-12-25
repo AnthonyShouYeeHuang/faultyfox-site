@@ -22,3 +22,5 @@ npx wrangler pages deploy
 ```bash
 npx wrangler kv key list --binding WAITLIST --remote
 ```
+
+Browsers cache `styles.css` and `waitlist.js` for four hours. When either changes, change its `?v=` in `public/index.html` too, or returning visitors get the new page with the old file.
