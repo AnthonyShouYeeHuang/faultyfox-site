@@ -1,5 +1,7 @@
 // POST /api/waitlist  { email, game }
 // Stores one KV entry per game+email: key "spin-devil:you@email.com" -> signup time.
+// "spin-devil" is Spindemonium and "clawback" is Overclaw (their old titles): keep the ids so old and new
+// signups stay together.
 const GAMES = ["spin-devil", "clawback"];
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const ALLOWED_HOSTS = ["faultyfox.com", "www.faultyfox.com", "faultyfox-site.pages.dev", "localhost"];
