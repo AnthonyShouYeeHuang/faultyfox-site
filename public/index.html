@@ -4,72 +4,83 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Faulty Fox Studios</title>
-  <meta name="description" content="Faulty Fox Studios makes games about how people think. Play our daily games Gruff, Bobbin and Gambit, wishlist Spindemonium on Steam, and join the waitlist for Overclaw." />
+  <meta name="description" content="Faulty Fox Studios is an indie game studio. Wishlist Spindemonium on Steam, play the daily games Gruff, Bobbin and Gambit, and join the waitlist for Overclaw." />
   <link rel="canonical" href="https://faultyfox.com/" />
   <link rel="icon" type="image/png" href="/favicon.png" />
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Jersey+10&display=swap" rel="stylesheet" />
+  <meta name="theme-color" content="#120b10" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://faultyfox.com/" />
+  <meta property="og:site_name" content="Faulty Fox Studios" />
+  <meta property="og:title" content="Spindemonium and more from Faulty Fox Studios" />
+  <meta property="og:description" content="Table tennis in Hell, three small daily games, and a cyberpunk crane-game roguelite." />
+  <meta property="og:image" content="https://faultyfox.com/img/share.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Spindemonium: Zeph plays table tennis in front of a crowd of devils" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Jersey+10&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
-  <div class="page">
-    <header>
-      <img src="/logo-pixel.png" alt="Faulty Fox Studios" width="760" height="536" />
-    </header>
+  <header class="top">
+    <a class="home" href="/"><img class="pixel" src="/img/fox.png" alt="" width="384" height="336" />Faulty Fox Studios</a>
+    <nav aria-label="Games">
+      <a href="#spindemonium">Spindemonium</a>
+      <a href="#deviations">Deviations</a>
+      <a href="#overclaw">Overclaw</a>
+    </nav>
+  </header>
 
-    <div class="hero">
-      <h1>We make games about how people think.</h1>
-      <p>Small studio, odd ideas: quick daily games, and action games with a twist.</p>
+  <main>
+    <section class="hero" id="spindemonium">
+      <img class="art" src="/img/spin-crowd.webp" alt="Zeph plays table tennis in front of a crowd of devils, with Nib the scorekeeper beside him" width="1344" height="756" fetchpriority="high" />
+      <div class="strip">
+        <h1><img src="/spindemonium-logo.png" alt="Spindemonium" width="1200" height="172" /></h1>
+        <p>Table tennis in Hell. Real spin physics, cursed abilities, nine arenas, and characters and equipment to mix and match.</p>
+        <a class="btn btn-steam" href="https://store.steampowered.com/app/5655730/Spindemonium/?utm_source=faultyfox&amp;utm_campaign=website">Wishlist on Steam</a>
+      </div>
+    </section>
+
+    <div class="pair">
+      <section class="deviations" id="deviations">
+        <h2>Deviations</h2>
+        <p>Three small games, new every day.</p>
+        <ul>
+          <li><a href="https://www.deviationsgame.com/gruff/"><img src="/img/gruff.webp" alt="" width="601" height="384" loading="lazy" /><b>Gruff</b> Link two topics.</a></li>
+          <li><a href="https://www.deviationsgame.com/bobbin/"><img src="/img/bobbin.webp" alt="" width="601" height="384" loading="lazy" /><b>Bobbin</b> Who's at Granny's door?</a></li>
+          <li><a href="https://www.deviationsgame.com/gambit/"><img src="/img/gambit.webp" alt="" width="601" height="384" loading="lazy" /><b>Gambit</b> Two-handed rock-paper-scissors.</a></li>
+        </ul>
+        <a class="btn btn-play" href="https://www.deviationsgame.com">Play today's games</a>
+      </section>
+
+      <section class="overclaw" id="overclaw">
+        <img class="bg" src="/img/overclaw.webp" alt="" width="960" height="1080" loading="lazy" />
+        <h2><img src="/img/overclaw-logo.png" alt="Overclaw" width="826" height="160" loading="lazy" /></h2>
+        <p>A cyberpunk crane-game roguelite. Grab prizes, then decide what to sell and what to keep.</p>
+        <a class="btn btn-claw" href="#waitlist">Join the waitlist</a>
+      </section>
     </div>
 
-    <section>
-      <h2>Out now</h2>
-      <div class="card">
-        <h3 class="deviations-logo">Deviations</h3>
-        <p class="tagline">Three small games, new every day.</p>
-        <ul class="games">
-          <li><strong>Gruff</strong> Name something that links two topics.</li>
-          <li><strong>Bobbin</strong> Red is off to Granny's. Who answers the door?</li>
-          <li><strong>Gambit</strong> Two-handed rock-paper-scissors.</li>
-        </ul>
-        <a class="btn" href="https://www.deviationsgame.com">Play Deviations</a>
-      </div>
+    <section class="signup" id="waitlist">
+      <h2>Get an email when a game is out.</h2>
+      <form class="waitlist">
+        <select name="game" aria-label="Game">
+          <option value="clawback">Overclaw</option>
+          <option value="spin-devil">Spindemonium</option>
+        </select>
+        <input type="email" name="email" placeholder="you@email.com" autocomplete="email" required aria-label="Email" />
+        <button class="btn btn-email" type="submit">Email me</button>
+        <p class="msg" aria-live="polite"></p>
+      </form>
     </section>
+  </main>
 
-    <section>
-      <h2>Coming soon</h2>
-
-      <div class="card">
-        <span class="tag">In development</span>
-        <h3 class="game-logo"><img src="/spindemonium-logo.png" alt="Spindemonium" width="1200" height="172" /></h3>
-        <p class="tagline">Table tennis in Hell.</p>
-        <p>Real spin physics, cursed abilities and nine arenas. Mix and match characters and equipment to build your own play style.</p>
-        <a class="btn" href="https://store.steampowered.com/app/5655730/Spindemonium/?utm_source=faultyfox&amp;utm_campaign=website">Wishlist on Steam</a>
-        <p class="or">Or get an email when it's out:</p>
-        <form class="waitlist" data-game="spin-devil">
-          <input type="email" name="email" placeholder="you@email.com" required aria-label="Email for Spindemonium waitlist" />
-          <button class="btn btn-quiet" type="submit">Join the waitlist</button>
-          <p class="msg" aria-live="polite"></p>
-        </form>
-      </div>
-
-      <div class="card">
-        <span class="tag">In development</span>
-        <h3>Overclaw</h3>
-        <p class="tagline">A cyberpunk crane-game roguelite.</p>
-        <p>Nudge boxes, grab plushies and hit your daily cash target. Decide what to sell and what to keep. Relics and tools change how you play, and your growing collection makes every run stronger.</p>
-        <form class="waitlist" data-game="clawback">
-          <input type="email" name="email" placeholder="you@email.com" required aria-label="Email for Overclaw waitlist" />
-          <button class="btn" type="submit">Join the waitlist</button>
-          <p class="msg" aria-live="polite"></p>
-        </form>
-      </div>
-    </section>
-
-    <footer>
-      <p>Questions? <a href="mailto:support@faultyfox.com">support@faultyfox.com</a></p>
-      <p>© 2026 Faulty Fox Studios LLC</p>
-    </footer>
-  </div>
+  <footer>
+    <span>© 2026 Faulty Fox Studios LLC</span>
+    <a href="mailto:support@faultyfox.com">support@faultyfox.com</a>
+  </footer>
 
   <script src="/waitlist.js" defer></script>
 </body>

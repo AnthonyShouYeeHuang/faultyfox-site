@@ -9,7 +9,7 @@ document.querySelectorAll(".waitlist").forEach((form) => {
       const res = await fetch("/api/waitlist", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email: form.email.value, game: form.dataset.game }),
+        body: JSON.stringify({ email: form.email.value, game: form.game.value }),
       });
       if (!res.ok) throw new Error();
       msg.textContent = "You're on the list. We'll email you when it's ready.";
